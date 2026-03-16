@@ -1,0 +1,7 @@
+# Hugo build output (not docs/ — that's published to GitHub Pages)
+public/
+resources/
+.hugo_build.lock
+
+# macOS
+.DS_Store
